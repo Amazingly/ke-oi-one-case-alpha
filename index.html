@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#123f35" />
+    <meta
+      name="description"
+      content="Kế Ơi is a bilingual one-case prototype showing how AI can adapt the path to action without changing the approved answer."
+    />
+    <meta property="og:title" content="Kế Ơi — Let AI adapt the path, not the answer" />
+    <meta
+      property="og:description"
+      content="Try three delivery paths, inspect the locked facts, and watch the compiler block an altered deadline."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <title>Kế Ơi — One-case bilingual alpha</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#demo">Skip to the demonstration</a>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Kế Ơi home">Kế Ơi</a>
+      <div class="top-actions">
+        <span id="grant-note">Grant prototype · synthetic case</span>
+        <button id="language-toggle" class="language-toggle" type="button" aria-label="Chuyển sang tiếng Việt">
+          VI
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow" id="eyebrow">A bounded behavioural compiler</p>
+          <h1 id="hero-title">Let AI adapt the path,<br /><em>not the answer.</em></h1>
+        </div>
+        <div class="hero-note">
+          <p id="hero-copy">
+            One approved answer can be easier to act on in different ways. Kế Ơi lets an AI planner choose a
+            permitted delivery path, then checks the plan before anything reaches the person.
+          </p>
+          <div class="privacy-line" id="privacy-line">No account · no analytics · no personal data · no live model call</div>
+        </div>
+      </section>
+
+      <ol class="pipeline" aria-label="Kế Ơi transformation pipeline">
+        <li><span>01</span><strong id="pipeline-1">Approved Answer Card</strong></li>
+        <li><span>02</span><strong id="pipeline-2">AI proposes a typed plan</strong></li>
+        <li><span>03</span><strong id="pipeline-3">Compiler checks every operation</strong></li>
+        <li><span>04</span><strong id="pipeline-4">Person sees a safe path</strong></li>
+      </ol>
+
+      <section class="demo" id="demo" aria-label="Interactive Kế Ơi one-case demonstration">
+        <aside class="left-column">
+          <section class="panel answer-card" aria-labelledby="answer-card-title">
+            <div class="section-kicker"><span>01</span><p id="answer-card-kicker">Source controlled</p></div>
+            <h2 id="answer-card-title">Locked Answer Card</h2>
+            <p class="panel-intro" id="answer-card-intro">Fictional practice rule SR-01</p>
+            <dl id="facts-list" class="facts-list"></dl>
+          </section>
+
+          <section class="panel choice-card" aria-labelledby="choice-title">
+            <div class="section-kicker"><span>02</span><p id="choice-kicker">User chosen</p></div>
+            <h2 id="choice-title">Choose today’s barrier</h2>
+            <p class="panel-intro" id="choice-intro">This changes delivery only. It is not a diagnosis or profile.</p>
+            <fieldset>
+              <legend id="choice-legend">Which sentence fits right now?</legend>
+              <div id="mode-options" class="mode-options"></div>
+            </fieldset>
+          </section>
+        </aside>
+
+        <section class="phone" aria-labelledby="coach-title">
+          <div class="phone-bar">
+            <div class="avatar" aria-hidden="true">K</div>
+            <div>
+              <strong>Kế Ơi</strong>
+              <span id="case-label">Synthetic household-business case</span>
+            </div>
+            <i aria-hidden="true"></i>
+          </div>
+          <div class="phone-body">
+            <div id="compiler-banner" class="compiler-banner" role="status" aria-live="polite"></div>
+            <p class="coach-label" id="coach-label">Kế Ơi says</p>
+            <h2 id="coach-title"></h2>
+            <div id="locked-strip" class="locked-strip"></div>
+            <p class="steps-label" id="steps-label">Next steps</p>
+            <ol id="steps-list" class="steps-list"></ol>
+            <button id="compare-button" class="secondary-button" type="button" aria-expanded="false">
+              Compare with the unadapted answer
+            </button>
+            <div id="original-answer" class="original-answer" hidden></div>
+          </div>
+        </section>
+
+        <aside class="right-column">
+          <section class="panel plan-card" aria-labelledby="plan-title">
+            <div class="section-kicker"><span>03</span><p id="plan-kicker">Machine readable</p></div>
+            <h2 id="plan-title">Transformation Plan</h2>
+            <p class="panel-intro" id="plan-intro">The planner returns identifiers—not new advice.</p>
+            <pre id="plan-code" tabindex="0" aria-label="Current transformation plan"></pre>
+            <button id="attack-button" class="attack-button" type="button">Try an altered deadline</button>
+          </section>
+
+          <section class="panel receipt-card" aria-labelledby="receipt-title">
+            <div class="section-kicker"><span>04</span><p id="receipt-kicker">Auditable</p></div>
+            <h2 id="receipt-title">Behavioural Receipt</h2>
+            <p class="panel-intro" id="receipt-intro">Evidence of what the delivery layer changed and preserved.</p>
+            <dl id="receipt-list" class="receipt-list"></dl>
+            <button id="download-button" class="primary-button" type="button">Download receipt JSON</button>
+          </section>
+        </aside>
+      </section>
+
+      <section class="boundary" aria-labelledby="boundary-title">
+        <div>
+          <p class="eyebrow" id="boundary-eyebrow">The claim, precisely</p>
+          <h2 id="boundary-title">AI chooses a route through approved material. It does not author the obligation.</h2>
+        </div>
+        <div class="boundary-grid">
+          <article>
+            <span class="allowed" id="allowed-label">AI may</span>
+            <p id="allowed-copy">Choose an approved mode, order approved steps, surface a check, or divide a task.</p>
+          </article>
+          <article>
+            <span class="blocked" id="blocked-label">AI may not</span>
+            <p id="blocked-copy">Write free text, invent an action, or change the deadline, amount, source, or escalation route.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Kế Ơi alpha 0.1</strong>
+      <p id="footer-note">
+        The rule, business and amount are fictional. This prototype is not tax, legal or business advice.
+      </p>
+    </footer>
+  </body>
+</html>
